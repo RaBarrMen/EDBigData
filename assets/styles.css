@@ -1,0 +1,146 @@
+/* General */
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #f5f7fa;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: #2c3e50;
+  color: #fff;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,.2);
+}
+
+header h1 {
+  margin: 0 0 12px 0;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.menu-title {
+  font-weight: 600;
+  margin-right: 6px;
+  color: #ffd166;
+}
+
+nav a {
+  background: #34495e;
+  color: #ecf0f1;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  text-decoration: none;
+  transition: background .2s;
+}
+
+nav a:hover {
+  background: #1abc9c;
+  color: #fff;
+}
+
+/* Main */
+main {
+  padding: 25px;
+}
+
+/* Tablas */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,.06);
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+th {
+  background: #f0f2f5;
+  font-weight: 600;
+}
+
+/* Footer */
+footer {
+  background: #2c3e50;
+  color: #ecf0f1;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  font-size: 13px;
+}
+
+/* Layout general */
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  background: #2c3e50;
+  color: #ecf0f1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sidebar h2 {
+  font-size: 16px;
+  margin: 15px 0 5px;
+  color: #ffd166;
+}
+
+.sidebar a {
+  color: #ecf0f1;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  text-decoration: none;
+  transition: background .2s;
+  display: block;
+}
+
+.sidebar a:hover {
+  background: #1abc9c;
+  color: #fff;
+}
+
+.content {
+  flex: 1;
+  padding: 25px;
+  background: #f5f7fa;
+}
+
+.content header {
+  margin-bottom: 20px;
+}
+
+.content h1 {
+  font-size: 24px;
+  margin: 0;
+}
